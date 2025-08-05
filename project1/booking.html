@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><h1>Book Your Trip</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="places.html">Places</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html">Booking</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="container">
+    <h2>Book Your Dream Vacation</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Your Name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required />
+
+      <label for="destination">Select Destination</label>
+      <select id="destination" required>
+        <option value="">-- Select Destination --</option>
+        <option>Paris</option>
+        <option>Bali</option>
+        <option>New York</option>
+      </select>
+
+      <label for="date">Travel Date</label>
+      <input type="date" id="date" required />
+
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+  <footer>
+    <p>© 2025 Intelligent Tourist System</p>
+  </footer>
+</body>
+</html>
